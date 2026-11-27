@@ -9,6 +9,7 @@ Full-stack developer in Toronto. I build and ship production web apps end to end
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [**MidiRoad**](https://midiroad.com) | Storefront for MIDI drum kits, with a playable in-browser beat demo and Stripe checkout | Next.js, TypeScript, Stripe |
+| [**OyeKulcha**](https://oyekulcha.vercel.app) | Online ordering for a multi-location restaurant (demo brand): location picker with live hours, menu with options, guest checkout, order tracking and a kitchen board | Next.js, TypeScript, Neon Postgres, Vercel |
 | [**PromptNest**](https://www.promptnest.info) | Prompt enhancer and optimizer for LLMs | Next.js, TypeScript |
 | [**harinder.dev**](https://harinder.dev) | My portfolio site | React, TypeScript, Vite |
 | [**JSON Formatter**](https://json-formatter-chi.vercel.app) | Format, validate and explore JSON with syntax highlighting | Next.js, TypeScript |
