@@ -15,8 +15,8 @@ Full-stack developer in Toronto. I build and ship production web apps end to end
 
 ### Currently
 
-- Learning Spring Boot in public: [learning-spring-boot](https://github.com/hrindrsmaan/learning-spring-boot)
-- Practicing CI/CD pipelines: [ci-cd](https://github.com/hrindrsmaan/ci-cd)
+- Learning Spring Boot in public: [spring-boot-lessons](https://github.com/hrindrsmaan/spring-boot-lessons)
+- Practicing CI/CD pipelines: [express-ci-pipeline](https://github.com/hrindrsmaan/express-ci-pipeline)
 
 ### Get in touch
 
